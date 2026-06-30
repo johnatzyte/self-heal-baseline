@@ -1,0 +1,28 @@
+{
+  "_encoding": null,
+  "headers": [
+    [
+      "Date",
+      "Tue, 30 Jun 2026 06:06:35 GMT"
+    ],
+    [
+      "Last-Modified",
+      "Wed, 08 Feb 2023 21:02:32 GMT"
+    ],
+    [
+      "Etag",
+      "W/\"63e40de8-c85e\""
+    ],
+    [
+      "Content-Type",
+      "text/html"
+    ],
+    [
+      "Strict-Transport-Security",
+      "max-age=0; includeSubDomains; preload"
+    ]
+  ],
+  "status": 200,
+  "type": "HttpResponse",
+  "url": "https://books.toscrape.com/"
+}
